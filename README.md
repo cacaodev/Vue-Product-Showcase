@@ -2,17 +2,17 @@
 Este proyecto consiste en una aplicación web de catálogo de productos desarrollada con Vue.js. El objetivo de la entrega es demostrar la integración de manejo de estado global, el consumo de APIs, testing automatizado y la implementación de un diseño responsivo utilizando librerías de componentes.
 ## Instalación y Configuración en Consola
 1. **Clonar el repositorio y entrar a la carpeta:**
-   - git clone `https://github.com/cacaodev/Vue-Product-Showcase.git`
-   - cd vue-product-showcase
+   `git clone https://github.com/cacaodev/Vue-Product-Showcase.git`
+   `cd vue-product-showcase`
 2. **Instalar las dependencias:**
-   - npm install
+   `npm install`
 3. **Compilar y recargar en caliente (desarrollo):**
-   - npm run serve
+   `npm run serve`
 4. **Ejecutar Pruebas Unitarias (Jest):**
-   - npm run test:unit
+   `npm run test:unit`
 5. **Ejecutar Prueba E2E (Cypress):**
-   - npm run test:e2e
-   - *Nota: Si Windows se queda cargando o presenta timeout, usar:* npm run test:e2e -- --headless
+   `npm run test:e2e`
+   - *Nota: Si Windows se queda cargando o presenta timeout, usar:* `npm run test:e2e -- --headless`
 ## Justificaciones Técnicas
 1. **Consumo de API - DummyJSON**
    - Inicialmente iba a utilizar Fake Store API, pero debido a caídas constantes de su servidor (*Error 523*) y problemas de CORS que bloqueaban las peticiones, el consumo se migró a DummyJSON. Esta alternativa resultó ser más estable y ofrece una buena estructura de datos para manejar las categorías de los productos.
